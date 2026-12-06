@@ -16,4 +16,4 @@ Freelance developer from Argentina with experience building business application
 | [Java academic projects](https://github.com/Matiasescujuri/UADE-2025-PROGRA-II) | Object-oriented programming and data structures |
 | Business websites | Responsive web development |
 
-Open to junior and trainee opportunities in backend development, SQL and database administration.
+Focused on designing reliable backend systems, building efficient relational databases, and transforming business requirements into practical software solutions.
