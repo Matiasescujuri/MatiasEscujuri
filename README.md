@@ -1,40 +1,19 @@
- Hi, I'm Matías Escujuri 
+# Matias Escujuri
 
- Freelance Developer · Informatics Engineering Student at UADE
+**Backend & Database Development · Informatics Engineering Student at UADE**
 
-I'm a developer from Argentina with freelance experience building websites and business management applications for real clients.
+Freelance developer from Argentina with experience building business applications and websites for real clients. Focused on Java, SQL, relational databases and backend systems.
 
-I've worked on frontend, backend and database development, from understanding client requirements to implementing and improving their applications.
+### Technology stack
 
-My main interest is backend development, and I'm continuing to develop my skills in Java, PostgreSQL and REST APIs.
+`Java` · `SQL` · `PostgreSQL` · `JavaScript` · `Supabase` · `React` · `React Native` · `Git`
 
-tecnologias  
+### Selected work
 
-- **Languages:** Java, JavaScript, SQL, HTML and CSS
-- **Frontend & Mobile:** React, React Native and Expo
-- **Database & Backend Services:** PostgreSQL and Supabase
+| Project | Focus |
+| --- | --- |
+| [Cascada de los Ángeles](https://github.com/Matiasescujuri/Cascada-app) | Business management, orders, logistics and role-based access |
+| [Java academic projects](https://github.com/Matiasescujuri/UADE-2025-PROGRA-II) | Object-oriented programming and data structures |
+| Business websites | Responsive web development |
 
-freenlance
-
-
-### Cascada de los Ángeles
-A management system developed for a water distribution business.
-
-The project covers orders, sales, inventory and delivery workflows, with user roles and permissions across branches.
-
-**Technologies:** React Native, Expo, Supabase and PostgreSQL.
-
-I also developed a separate commercial website for the business using React and Vite.
-
-Gardering
-A website developed for a gardening business using React.
-
-I visited the business, gathered the client's requirements and took original photographs for the website.
-
-## Currently Learning
-
-Deepening my knowledge of backend development, REST APIs and Docker.
-
- Career Focus 
-
-Looking for junior development opportunities where I can contribute, learn from a team and keep building useful software.
+Open to junior and trainee opportunities in backend development, SQL and database administration.
