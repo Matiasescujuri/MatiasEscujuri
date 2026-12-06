@@ -1,19 +1,51 @@
-# Matias Escujuri
+# Hi, I'm Matias Escujuri 👋
 
-**Backend & Database Development · Informatics Engineering Student at UADE**
+**Backend Developer · Database Development · Informatics Engineering — Argentina 🇦🇷**
 
-Freelance developer from Argentina with experience building business applications and websites for real clients. Focused on Java, SQL, relational databases and backend systems.
+I'm a freelance software developer focused on backend systems, relational databases and business management applications.
 
-### Technology stack
+My experience includes developing software solutions for real businesses, from database design to application implementation.
 
-`Java` · `SQL` · `PostgreSQL` · `JavaScript` · `Supabase` · `React` · `React Native` · `Git`
+- 💻 **Working with:** Java, SQL, PostgreSQL, Supabase and JavaScript.
+- 🗄️ **Special interests:** Database architecture, query optimization and backend development.
+- 🎓 **Education:** Informatics Engineering — UADE.
 
-### Selected work
+---
 
-| Project | Focus |
+## 🛠️ Technical skills
+
+| Area | Technologies |
 | --- | --- |
-| [Cascada de los Ángeles](https://github.com/Matiasescujuri/Cascada-app) | Business management, orders, logistics and role-based access |
-| [Java academic projects](https://github.com/Matiasescujuri/UADE-2025-PROGRA-II) | Object-oriented programming and data structures |
-| Business websites | Responsive web development |
+| Backend | Java, REST APIs |
+| Databases | SQL, PostgreSQL |
+| Frontend | React, JavaScript |
+| Mobile | React Native, Expo |
+| Tools & platforms | Git, Supabase |
 
-Focused on designing reliable backend systems, building efficient relational databases, and transforming business requirements into practical software solutions.
+---
+
+## 🚀 Professional projects
+
+| Project | Description | Code / Portfolio |
+| --- | --- | --- |
+| Cascada de los Ángeles | Business management, orders, logistics and role-based access | [Project documentation](https://github.com/Matiasescujuri/Cascada-app) |
+| Commercial websites | Responsive websites for real businesses | — |
+
+---
+
+## 🗄️ Database Engineering
+
+Areas of focus: relational database design, SQL queries, data integrity, database administration and query performance.
+
+---
+
+## 📂 Java Projects
+
+| Project | Focus | Repository |
+| --- | --- | --- |
+| Data structures | Object-oriented programming, collections and graphs | [View code](https://github.com/Matiasescujuri/UADE-2025-PROGRA-II) |
+| Barco UADE | Object-oriented game development | [View code](https://github.com/Matiasescujuri/Barco-Uade) |
+
+---
+
+Focused on designing reliable backend systems, building efficient relational databases and transforming business requirements into practical software solutions.
